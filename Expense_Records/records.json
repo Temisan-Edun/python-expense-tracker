@@ -1,0 +1,34 @@
+{
+    "category": [
+        {
+            "category_id": "5b48f8a1",
+            "category_name": "Transportation",
+            "expenses": [
+                {
+                    "expense_id": "2ac9d85f",
+                    "date_created": "2026-12-10",
+                    "name": "transport",
+                    "price_of_item": 3000.0
+                }
+            ]
+        },
+        {
+            "category_id": "c12887a9",
+            "category_name": "Feeding",
+            "expenses": [
+                {
+                    "expense_id": "edbafdda",
+                    "date_created": "2026-12-10",
+                    "name": "Tomatoes",
+                    "price_of_item": 500.0
+                },
+                {
+                    "expense_id": "22c13fd7",
+                    "date_created": "2026-12-10",
+                    "name": "Fan purchase",
+                    "price_of_item": 23000.0
+                }
+            ]
+        }
+    ]
+}
